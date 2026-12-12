@@ -1,3 +1,8 @@
+## Unreleased
+
+* [**CHORE**] Migrate to built-in Kotlin (AGP 9); the plugin no longer applies the Kotlin Gradle Plugin
+* [**CHORE**] Update dependency constraints to `sdk: ^3.12.0` `flutter: '>=3.44.0'`
+
 ## 4.0.0
 
 * [**RENAME**] Rename `PermissionRequestResult` to `ActivityPermission`
